@@ -13,7 +13,11 @@ Conseguir que a mensagem "SmartLamp: Dispositivo conectado ...\n" pareca no dmes
 
 `lsmod`
 
-3. Para descarregar 
+3. Para descarregar o módulo padrão 
+
+`sudo rmmod smartlamp.ko`
+
+4. Para carregar 
 
 `sudo insmod smartlamp.ko`
 
