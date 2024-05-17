@@ -30,15 +30,17 @@ Esses IDs foram usados para modificar o arquivo `probe.c`
 
 2. Modificação do Makefile
 
-`cd smartlamp-kernel-module
+`cd smartlamp-kernel-module`
 
-nano Makefile`
+`nano Makefile`
 
 3. Compilar/carregar o módulo
-`make
 
-sudo insmod probe.ko`
+`make`
+
+`sudo insmod probe.ko`
 
 4. Verificar mensagem "SmartLamp: Dispositivo conectado ..."
+
 `sudo dmesg`
 
