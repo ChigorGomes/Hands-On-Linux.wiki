@@ -4,8 +4,8 @@ Conseguir que a mensagem "SmartLamp: Dispositivo conectado ...\n" pareca no dmes
 ### Comandos de terminal para descarregar o driver padrão do esp32
 
 1. Para clonar
-`git clone https://github.com/natalia-rufino/Hands-On-Linux.git`
-`cd Hands-On-Linux`
+`git clone https://github.com/natalia-rufino/Hands-On-Linux.git
+cd Hands-On-Linux`
 
 2. Para listar os módulos carregagos
 `lsmod`
@@ -24,13 +24,12 @@ Encontramos então as informações:
 Esses IDs foram usados para modificar o arquivo `probe.c`
 
 2. Modificação do Makefile
-`cd smartlamp-kernel-module`
-Para editar
-`nano Makefile`
+`cd smartlamp-kernel-module
+nano Makefile`
 
 3. Compilar/carregar o módulo
-`make`
-`sudo insmod probe.ko`
+`make
+sudo insmod probe.ko`
 
 4. Verificar mensagem "SmartLamp: Dispositivo conectado ..."
 `sudo dmesg`
