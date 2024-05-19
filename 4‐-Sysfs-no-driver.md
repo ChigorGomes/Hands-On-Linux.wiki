@@ -3,9 +3,9 @@ O sysfs é um recurso do Kernel para exportar informações úteis sobre o siste
 
 ## Struct kobj_attribute
 
-1. led| ldr
-2. S_IRUGO | S_IWUSR
-3.  attr_show
-4.  attr_store
+1. led| ldr: sensor utilizado na função podendo ser led ou ldr. 
+2. S_IRUGO | S_IWUSR : permissões de execução do arquivo no usuário.
+3. attr_show: função que ler o valor de um atributo(LDR ou LED) e escreve em um buffer.
+4. attr_store: 
 
 
