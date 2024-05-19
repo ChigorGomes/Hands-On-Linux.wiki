@@ -9,3 +9,4 @@ O sysfs é um recurso do Kernel para exportar informações úteis sobre o siste
 4. attr_store: função que escreve no arquivo convertendo o valor recebido (LED/LDR) para um inteiro, retorna erro caso o valor passado seja inválido.
 
 
+Aluno: Cicero
