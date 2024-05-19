@@ -4,7 +4,7 @@ O sysfs é um recurso do Kernel para exportar informações úteis sobre o siste
 ## Struct kobj_attribute
 
 1. led| ldr
-2. S_IRUGO | S_IWUSR,
+2. S_IRUGO | S_IWUSR
 3.  attr_show
 4.  attr_store
 
