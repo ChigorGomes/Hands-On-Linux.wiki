@@ -10,3 +10,7 @@ O sysfs é um recurso do Kernel para exportar informações úteis sobre o siste
 
 
 Aluno: Cicero
+# Modificações no código
+Com as mudanças preparadas na task 3 para o envio de comandos via USB, bastou integrar essas mudanças no arquivo sysfs.c e adicionar uma logica para enviar GET_LDR ou GET_LED a depender de qual local no sysfs recebeu o cat.
+Com isso apenas alguns ajustes precisaram ser feitos para enviar o comando no attr_show e receber a resposta do usb_serial_read.
+Aluno: Vinicius (mudanças no sysfs.c)
