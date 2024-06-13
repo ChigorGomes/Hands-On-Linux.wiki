@@ -8,4 +8,4 @@ Para os pinos usamos PINO_LED = 23 e PINO_LDR = 33.
 * SET_LED:  A função é responsável por definir um valor de luminosidade para o LED (Cicero Higor developer)
 * GET_LDR:  A função é responsável por pegar o valor automático de luminosidade ambiente (Enzo Henrique developer)
 
-<img src="https://github.com/ChigorGomes/Hands-On-Linux/blob/main/assets/arduino_serial.png" width="500" >
+<img src="https://github.com/ChigorGomes/Hands-On-Linux/blob/main/assets/arduino_serial.png" width="900" >
