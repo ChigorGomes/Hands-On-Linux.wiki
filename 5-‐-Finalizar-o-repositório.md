@@ -6,7 +6,7 @@ Segue o nome dos participante que foram responsáveis pela finalização do repo
 
 **Natalia Rufino:** 2 ‐ Compilar e rodar o driver mínimo no notebook, 2.3‐ Sysfs no driver
 
-****Thaiane**: 4.1 Adicionar DHT no protótipo e firmware**
+**Thaiane**: 4.1 Adicionar DHT no protótipo e firmware
 
 **Vinicius Ferreira:** 3 ‐ Fazer o driver ler uma mensagem pela porta serial, 4‐ Sysfs no driver
 
